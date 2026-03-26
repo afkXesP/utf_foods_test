@@ -81,7 +81,7 @@ pip install -r requirements.txt
 
 ### 4. Создать файл окружения
 ```bash
-    cp .env_example .env
+cp .env_example .env
 ```
 
 ### 5. Применить миграции
