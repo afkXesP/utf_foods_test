@@ -1,7 +1,5 @@
 # UTF.tech Backend Test Task
 
-Тестовое задание на стеке **Django + Django REST Framework**.
-
 ## Описание
 
 Реализован API endpoint:
