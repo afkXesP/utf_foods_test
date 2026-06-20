@@ -1,5 +1,3 @@
-# UTF.tech Backend Test Task
-
 ## Описание
 
 Реализован API endpoint:
